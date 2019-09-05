@@ -6,8 +6,14 @@
   
 今日**Tips: 二叉树的遍历**   
 　　树的遍历实质上是将二叉树的各个结点转换成为一个线性序列来表示，按照根节点访问的顺序不同，分为以下三种：前序遍历，中序遍历，后序遍历。  
-**前序遍历 preOrder**：对树中的任意节点来说，访问顺序：本节点->左子树->右子树。  
-**中序遍历 inOrder**：对于树中的任意节点来说，访问顺序：左子树->本节点->右子树。  
-**后序遍历 postOrder**：对于树中的任意节点来说，访问顺序：左子树->右子树->本节点。   
+**前序遍历 preOrder**：  
+　　对树中的任意节点来说，访问顺序：本节点->左子树->右子树。  
+　　`递推公式: preOrder(r) = print r->preOrder(r->left)->preOrder(r->right)`  
+**中序遍历 inOrder**：  
+　　对于树中的任意节点来说，访问顺序：左子树->本节点->右子树。    
+　　`递推公式: inOrder(r) = inOrder(r->left)->print r->inOrder(r->right)`  
+**后序遍历 postOrder**：  
+　　对于树中的任意节点来说，访问顺序：左子树->右子树->本节点。  
+　　`递推公式: postOrder(r) = postOrder(r->left)->postOrder(r->right)->print r`  
   
 [一篇文章学会二叉树和二叉查找树](https://zhuanlan.zhihu.com/p/65663234)  
