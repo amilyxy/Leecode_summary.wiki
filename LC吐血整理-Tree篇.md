@@ -17,3 +17,7 @@
 　　`递推公式: postOrder(r) = postOrder(r->left)->postOrder(r->right)->print r`  
   
 [一篇文章学会二叉树和二叉查找树](https://zhuanlan.zhihu.com/p/65663234)  
+  
+### 94&145-中序遍历&后序遍历  
+之所以放在一起写呢，是因为二叉树的前中后序遍历“换汤不换药”  
+`Tree.py`里面的方法三不错，方法二是一次性堆进去，然后取出来，方法三即取即用。  
