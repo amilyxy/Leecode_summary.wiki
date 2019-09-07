@@ -14,6 +14,7 @@ True
 >>> list1 == list3       
 False
 >>> sorted(list1) == sorted(list3)     # 只要求元素相等  
+>>>list1.sort() == list3.sort()     #sorted()生成新的数组/list.sort()对自身改变
 ```  
 
 
