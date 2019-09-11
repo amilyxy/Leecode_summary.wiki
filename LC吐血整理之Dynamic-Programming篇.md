@@ -1,5 +1,5 @@
 ### 70.爬楼梯
-讲一下最容易理解的两个方法（以n = 6为例）：  
+讲一下最容易理解的两个方法（以n = 5为例）：  
 **1.暴力穷举法：** 每一步都有两种走法，直接穷举处所有走法，不符合要求的删除 
 <div align=center><img src="https://upload-images.jianshu.io/upload_images/2939241-3d55ff0348d07154.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/300"/  alt="符合要求的分支+1" ></div>    
 关键函数：
