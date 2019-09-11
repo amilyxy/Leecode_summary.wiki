@@ -13,7 +13,7 @@ def climb_stairs(i, n):
 　　return climb_stairs(i+1, n)+climb_stairs(i+1)
 ```
 
-**2. 动态规划法:** 到达第 ii 阶的方法总数就是到第 (i-1)(i−1) 阶和第 (i-2)(i−2) 阶的方法数之和  
+**2. 动态规划法:** 到达第 ii 阶的方法总数就是到第(i-1)阶和第(i-2)阶的方法数之和  
 关键函数：`ct[i] = ct[i-1] + ct[i-2]`　(climb_stairs[i] 表示到达i阶的方法数)  
 　　　　　上述ct[i]实际上也是第i个斐波那契数  
 
