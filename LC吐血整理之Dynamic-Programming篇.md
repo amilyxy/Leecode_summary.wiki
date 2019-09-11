@@ -10,7 +10,7 @@ def climb_stairs(i, n):
 　　　　return 0
 　　if i == n:
 　　　　return 1
-　　return climb_stairs(i+1, n)+climb_stairs[i+1]
+　　return climb_stairs(i+1, n)+climb_stairs(i+1)
 ```
 
 **2. 动态规划法:** 到达第 ii 阶的方法总数就是到第 (i-1)(i−1) 阶和第 (i-2)(i−2) 阶的方法数之和  
