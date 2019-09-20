@@ -33,8 +33,11 @@ x:'bye' y:'hello' z:'amilyxy'
 
 ### 24.两两交换链表中的节点    
 我的迭代解决方案，看看就好，变量太多，不推荐  
-<div align=center><img src="https://upload-images.jianshu.io/upload_images/2939241-eb6e7f890a5aebd7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/600"/  alt="我的迭代解决方案" ></div>  
+<div align=center><img src="https://upload-images.jianshu.io/upload_images/2939241-eb6e7f890a5aebd7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/600"/  alt="我的迭代解决方案" ></div>   
 
+- [编写递归函数的思路和技巧](https://zhuanlan.zhihu.com/p/34287414)   
+
+- [python的尾递归优化](https://www.cnblogs.com/Alexander-Lee/archive/2010/09/16/1827587.html)  
 
 
 
