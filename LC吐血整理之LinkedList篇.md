@@ -27,11 +27,14 @@ x:'hello' y:'amilyxy' z:'bye'
 >>> x,y,z = z,x,y   # x,y,z = (x:'bye','hello','amilyxy')
 x:'bye' y:'hello' z:'amilyxy'   
 ```
-### 141.环形链表
-其实这个题目我是这样想的，给链表实例对象添加一个属性，记录是否被访问到了 ，但其实本质也是把链表破坏了，有点不太好==  
-感觉双指针是比较好的解决方法
+### 141.环形链表  
+其实这个题目我是这样想的，给链表实例对象添加一个属性，记录是否被访问到了 ，但其实本质也是把链表破坏了，有点不太好==    
+感觉双指针是比较好的解决方法,指针`slow`每次走一步，指针`fast`每次走两步，如果他们最终遇上了，就说明链表中有环  
 
-### 
+### 24.两两交换链表中的节点    
+我的迭代解决方案，看看就好，变量太多，不推荐  
+<div align=center><img src="https://upload-images.jianshu.io/upload_images/2939241-eb6e7f890a5aebd7.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/600"/  alt="我的迭代解决方案" ></div>  
+
 
 
 
