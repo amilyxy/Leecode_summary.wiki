@@ -8,3 +8,4 @@ Welcome to the Leecode_summary wiki!
 - [LC吐血整理之Dynamic Programming篇](https://github.com/amilyxy/Leecode_summary/wiki/LC%E5%90%90%E8%A1%80%E6%95%B4%E7%90%86%E4%B9%8BDynamic-Programming%E7%AF%87)
 - [LC吐血整理之LinkedList篇](https://github.com/amilyxy/Leecode_summary/wiki/LC%E5%90%90%E8%A1%80%E6%95%B4%E7%90%86%E4%B9%8BLinkedList%E7%AF%87)
 - [LC吐血整理之Binary_Search篇](https://github.com/amilyxy/Leecode_summary/wiki/LC吐血整理之Binary_Search篇)
+- [LC吐血整理之Matrix篇](https://github.com/amilyxy/Leecode_summary/wiki/LC%E5%90%90%E8%A1%80%E6%95%B4%E7%90%86%E4%B9%8BMatrix%E7%AF%87)
